@@ -1,3 +1,3 @@
 ## flip.everyone.wtf
 
-Install using yarn, deploy using ```yarn deploy```
+Install using yarn, build using ```yarn build```
